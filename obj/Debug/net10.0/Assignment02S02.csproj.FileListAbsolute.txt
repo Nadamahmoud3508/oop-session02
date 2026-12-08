@@ -1,0 +1,15 @@
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\bin\Debug\net10.0\Assignment02S02.exe
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\bin\Debug\net10.0\Assignment02S02.deps.json
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\bin\Debug\net10.0\Assignment02S02.runtimeconfig.json
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\bin\Debug\net10.0\Assignment02S02.dll
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\bin\Debug\net10.0\Assignment02S02.pdb
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignment02S02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignment02S02.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignment02S02.AssemblyInfo.cs
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignment02S02.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignment02S02.dll
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\refint\Assignment02S02.dll
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignment02S02.pdb
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignment02S02.genruntimeconfig.cache
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\ref\Assignment02S02.dll
+C:\Users\dell\source\repos\Assignment02S02OOP\Assignment02S02\obj\Debug\net10.0\Assignme.39B78FB8.Up2Date
